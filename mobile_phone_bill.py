@@ -1,0 +1,6 @@
+print("Package Options:")
+print()
+print("Package A:")
+print("Monthly Charge: $39.99")
+print("Included Minutes: 450")
+print("Additional Minutes: ")
